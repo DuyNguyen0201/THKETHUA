@@ -33,3 +33,7 @@ public class Main {
         o3.checkout();
     }
 }
+
+class abc {
+
+}
