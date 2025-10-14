@@ -30,8 +30,6 @@ public class Main {
     }
 }
 
-class ABC {
-    // Sản phẩm mẫu
-    static Product p1 = new Product("P001", "Sản phẩm 1", 100000);
-    static Product p2 = new Product("P002", "Sản phẩm 2",
+class abc {
+
 }
